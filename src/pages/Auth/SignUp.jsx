@@ -17,7 +17,7 @@ import { validateAvatar, validateEmail, validatePassword } from '../../utils/hel
 import axiosInstance from '../../utils/axiosinstance';
 import { API_PATHS } from '../../utils/apiPaths';
 import { useAuth } from '../../context/AuthContext';
-import uploadImage from '../../utils/uploadimage';
+import uploadImage from '../../utils/uploadImage';
 
 const SignUp = () => {
   const {login} = useAuth();
